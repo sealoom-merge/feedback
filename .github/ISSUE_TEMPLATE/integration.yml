@@ -1,0 +1,64 @@
+name: Integration problem
+description: Sealoom Merge does not start, or does not work properly, from git or another tool.
+labels: [integration, needs-triage]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        The [integration help page](https://sealoommerge.com/docs/troubleshooting/tool-integration/) solves the most common problems. Please try it first.
+
+        **This page is public.** Never paste code, file contents, file names or paths from your work. If you cannot describe the problem without them, email support@sealoommerge.com instead.
+  - type: input
+    id: tool
+    attributes:
+      label: Tool name and version
+      placeholder: git 2.52, Fork 2.14, Visual Studio 2026 18.1
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Sealoom Merge version
+      description: Shown in Help > About.
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version
+      description: "Press Windows+R, type winver and press Enter. Include the build number."
+    validations:
+      required: true
+  - type: dropdown
+    id: task
+    attributes:
+      label: What were you doing?
+      options:
+        - Comparing two versions (diff)
+        - Resolving a conflict (merge)
+        - Comparing folders
+        - Setting up the tool
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: command
+    attributes:
+      label: Command line or tool settings
+      description: The command your tool uses to start Sealoom Merge, if you know it. Replace every path and file name with a placeholder such as BASE, LOCAL, REMOTE or MERGED.
+      placeholder: Copy the command here, with placeholders in place of paths.
+      render: text
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened, and what did you expect?
+      description: Include the exact words of any error message, without file names or paths. Check that a screenshot shows nothing confidential before you add it.
+    validations:
+      required: true
+  - type: checkboxes
+    id: confidential
+    attributes:
+      label: Confidential content
+      options:
+        - label: I have removed confidential content. This report has no code, file contents, file names or paths from my work.
+          required: true

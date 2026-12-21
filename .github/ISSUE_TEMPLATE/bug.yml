@@ -1,0 +1,79 @@
+name: Bug report
+description: Something in Sealoom Merge does not work as it should.
+labels: [bug, needs-triage]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This page is public.** Never paste code, file contents, file names or paths from your work. Use made-up names and a small made-up example.
+
+        If the problem can only be seen with your own files, email support@sealoommerge.com instead. We send you a private upload link.
+  - type: input
+    id: version
+    attributes:
+      label: Sealoom Merge version
+      description: Shown in Help > About.
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version
+      description: "Press Windows+R, type winver and press Enter. Include the build number."
+      placeholder: Windows 11 version 25H2, build 26200.1234
+    validations:
+      required: true
+  - type: dropdown
+    id: architecture
+    attributes:
+      label: Processor
+      description: "Settings > System > About, next to System type."
+      options:
+        - x64 (Intel or AMD)
+        - ARM64
+        - Not sure
+    validations:
+      required: true
+  - type: dropdown
+    id: started-by
+    attributes:
+      label: How was Sealoom Merge started?
+      options:
+        - I opened it myself
+        - From File Explorer
+        - git on the command line
+        - Fork
+        - Visual Studio
+        - Another tool (name it in the steps)
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to see the problem
+      placeholder: |
+        1. Open two text files.
+        2. Choose ...
+        3. See ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened instead?
+      description: Include the exact words of any error message, without file names or paths. Check that a screenshot shows nothing confidential before you add it.
+    validations:
+      required: true
+  - type: checkboxes
+    id: confidential
+    attributes:
+      label: Confidential content
+      options:
+        - label: I have removed confidential content. This report has no code, file contents, file names or paths from my work.
+          required: true

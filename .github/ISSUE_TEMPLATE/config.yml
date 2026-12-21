@@ -1,0 +1,14 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Idea or feature request
+    url: https://github.com/sealoom-merge/feedback/discussions/categories/ideas
+    about: Suggest something new, or upvote an idea that is already there.
+  - name: Question
+    url: https://github.com/sealoom-merge/feedback/discussions/categories/q-a
+    about: Ask how to do something in Sealoom Merge.
+  - name: Security problem (private)
+    url: https://github.com/sealoom-merge/feedback/security/advisories/new
+    about: Report it privately. Please never post a security problem in public.
+  - name: Licence, order or anything with confidential files
+    url: https://sealoommerge.com/support/
+    about: Write to us by email. We send a private upload link if we need a file.
